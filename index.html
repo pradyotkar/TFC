@@ -3,306 +3,297 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TwinFab | AI-Powered Digital Twins for Semiconductor Manufacturing</title>
-    <meta name="description" content="TwinFab creates operational digital twins that unify physics simulation, AI models, and live sensor data for semiconductor fabs.">
+    <title>Pradyot Kar | Enterprise AI & Payment Infrastructure</title>
+    <meta name="description" content="Pradyot Kar helps enterprises and startups design reliable AI, compliance automation, and high-scale payment infrastructure.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Satoshi:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
-    <div class="grain-overlay"></div>
+<body data-page="home">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="site-glow site-glow-one"></div>
+    <div class="site-glow site-glow-two"></div>
 
-    <!-- Navigation -->
-    <nav id="navbar">
-        <div class="nav-container">
-            <a href="index.html" class="logo-link">
-                <img src="images/logo.png" alt="TwinFab Logo" class="logo-img">
+    <header class="site-header">
+        <nav class="nav-shell" aria-label="Primary navigation">
+            <a class="brand" href="index.html" aria-label="Pradyot Kar home">
+                <img src="images/brand-mark.svg" alt="" class="brand-mark">
+                <span>
+                    <strong>Pradyot Kar</strong>
+                    <small>Enterprise AI + Payments</small>
+                </span>
             </a>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="pages/solution.html">Solution</a></li>
-                <li><a href="pages/technology.html">Technology</a></li>
-                <li><a href="pages/about.html">About</a></li>
-                <li><a href="pages/contact.html" class="cta-button">Request Demo</a></li>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">
+                <span class="sr-only">Toggle navigation</span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="primary-menu">
+                <li><a href="index.html" data-nav="home">Home</a></li>
+                <li><a href="pages/expertise.html" data-nav="expertise">Expertise</a></li>
+                <li><a href="pages/experience.html" data-nav="experience">Experience</a></li>
+                <li><a href="pages/work.html" data-nav="work">Work</a></li>
+                <li><a href="pages/labs.html" data-nav="labs">Labs</a></li>
+                <li><a class="nav-cta" href="pages/contact.html" data-nav="contact">Discuss a Project</a></li>
             </ul>
-            <button class="mobile-menu-btn">☰</button>
-        </div>
-    </nav>
+        </nav>
+    </header>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <div class="eyebrow">Operational Digital Twins • Physics + AI</div>
-                <h1>Transform Cleanroom Operations with Real-Time Intelligence</h1>
-                <p class="hero-description">
-                    TwinFab creates living digital twins that unify physics simulation, AI models, and live sensor data—empowering semiconductor fabs to predict risks, optimize performance, and act with precision.
-                </p>
-                <div class="hero-buttons">
-                    <a href="pages/contact.html" class="btn-primary">Request a Demo</a>
-                    <a href="pages/technology.html" class="btn-secondary">Explore Platform</a>
-                </div>
-            </div>
-            <div class="hero-visual">
-                <div class="digital-twin-viz">
-                    <div class="viz-grid">
-                        <div class="viz-card">
-                            <div class="viz-icon">📊</div>
-                            <div class="viz-title">Virtual Sensing</div>
-                            <div class="viz-desc">Real-time visibility beyond physical sensors</div>
-                        </div>
-                        <div class="viz-card">
-                            <div class="viz-icon">🎯</div>
-                            <div class="viz-title">Predictive Alerts</div>
-                            <div class="viz-desc">Detect contamination risk before impact</div>
-                        </div>
-                        <div class="viz-card">
-                            <div class="viz-icon">⚡</div>
-                            <div class="viz-title">What-If Testing</div>
-                            <div class="viz-desc">Simulate changes before deployment</div>
-                        </div>
-                        <div class="viz-card">
-                            <div class="viz-icon">🔄</div>
-                            <div class="viz-title">Continuous Sync</div>
-                            <div class="viz-desc">Models aligned with real-time data</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Benefits Overview -->
-    <section style="background: rgba(10, 14, 39, 0.4); border-top: 1px solid var(--color-border);">
-        <div class="section-container">
-            <div class="section-header fade-in">
-                <div class="section-label">Impact</div>
-                <h2>Drive Efficiency, Reduce Risk, Maximize Yield</h2>
-                <p class="section-description">
-                    Move from reactive troubleshooting to predictive control with a digital twin that continuously learns from your operations.
-                </p>
-            </div>
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;">
-                <div class="card fade-in">
-                    <div style="width: 60px; height: 60px; background: var(--gradient-primary); border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; margin-bottom: 1.5rem;">🛡️</div>
-                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Prevent Yield Loss</h3>
-                    <p style="color: var(--color-gray); line-height: 1.7;">Detect contamination risk early with zone-level monitoring and virtual sensors.</p>
-                </div>
-                <div class="card fade-in">
-                    <div style="width: 60px; height: 60px; background: var(--gradient-primary); border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; margin-bottom: 1.5rem;">⏱️</div>
-                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Reduce Downtime</h3>
-                    <p style="color: var(--color-gray); line-height: 1.7;">Forecast filter and asset health with predictive analytics.</p>
-                </div>
-                <div class="card fade-in">
-                    <div style="width: 60px; height: 60px; background: var(--gradient-primary); border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; margin-bottom: 1.5rem;">⚙️</div>
-                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Optimize Efficiency</h3>
-                    <p style="color: var(--color-gray); line-height: 1.7;">Simulate what-if scenarios to improve performance and reduce energy consumption.</p>
-                </div>
-                <div class="card fade-in">
-                    <div style="width: 60px; height: 60px; background: var(--gradient-primary); border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; margin-bottom: 1.5rem;">✅</div>
-                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Operate with Confidence</h3>
-                    <p style="color: var(--color-gray); line-height: 1.7;">Transform complex cleanroom dynamics into clear, actionable recommendations.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Quick Platform Overview -->
-    <section>
-        <div class="section-container">
-            <div class="section-header fade-in">
-                <div class="section-label">Platform</div>
-                <h2>Physics-Grade Simulation Meets AI Intelligence</h2>
-            </div>
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center;">
-                <div class="fade-in">
-                    <h3>Live Digital Twin Technology</h3>
-                    <p style="color: var(--color-gray); font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;">
-                        Our platform continuously fuses live sensor feeds with physics-based models and AI inference to deliver real-time operational insights.
+    <main id="main">
+        <section class="hero section-pad">
+            <div class="container hero-grid">
+                <div class="hero-copy reveal">
+                    <p class="eyebrow">Enterprise AI - Payments - Infrastructure Reliability</p>
+                    <h1>Building reliable AI and payment systems for enterprises and startups</h1>
+                    <p class="hero-lede">
+                        Former Visa Senior Director with 24 years in global payment infrastructure. Today, Pradyot helps organizations design and deploy agentic AI, compliance automation, and high-reliability financial platforms.
                     </p>
-                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 1rem;">
-                        <li style="display: flex; align-items: start; gap: 1rem;">
-                            <span style="color: var(--color-accent); font-size: 1.2rem;">✓</span>
-                            <span style="color: var(--color-gray);">Virtual sensors provide visibility beyond physical gauges</span>
-                        </li>
-                        <li style="display: flex; align-items: start; gap: 1rem;">
-                            <span style="color: var(--color-accent); font-size: 1.2rem;">✓</span>
-                            <span style="color: var(--color-gray);">Predictive analytics forecast risk before escalation</span>
-                        </li>
-                        <li style="display: flex; align-items: start; gap: 1rem;">
-                            <span style="color: var(--color-accent); font-size: 1.2rem;">✓</span>
-                            <span style="color: var(--color-gray);">What-if simulation validates changes safely</span>
-                        </li>
-                    </ul>
-                    <div style="margin-top: 2rem;">
-                        <a href="pages/technology.html" class="btn-secondary">Learn More About Our Technology</a>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="pages/contact.html">Discuss a Project</a>
+                        <a class="btn btn-secondary" href="#experience">View Experience</a>
                     </div>
                 </div>
-                <div class="fade-in" style="background: linear-gradient(135deg, rgba(10, 14, 39, 0.9) 0%, rgba(10, 14, 39, 0.6) 100%); border: 1px solid var(--color-border); border-radius: 24px; padding: 3rem; position: relative; overflow: hidden;">
-                    <div style="position: relative; z-index: 1; display: flex; flex-direction: column; gap: 1.5rem;">
-                        <div style="display: flex; align-items: center; gap: 1.5rem; padding: 1.5rem; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px;">
-                            <div style="width: 50px; height: 50px; background: var(--gradient-primary); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem;">🏭</div>
-                            <div>
-                                <div style="font-weight: 600; margin-bottom: 0.25rem;">Real Fab Data</div>
-                                <div style="font-size: 0.85rem; color: var(--color-gray);">Live sensor integration</div>
-                            </div>
+                <aside class="profile-card reveal" aria-label="Profile highlights">
+                    <div class="profile-card-header">
+                        <div class="avatar" aria-hidden="true">PK</div>
+                        <div>
+                            <h2>Pradyot Kar</h2>
+                            <p>CEO (US), Bayshore Intelligence Solutions</p>
                         </div>
-                        <div style="text-align: center; color: var(--color-accent); font-size: 1.5rem;">↓</div>
-                        <div style="display: flex; align-items: center; gap: 1.5rem; padding: 1.5rem; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px;">
-                            <div style="width: 50px; height: 50px; background: var(--gradient-primary); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem;">🧮</div>
-                            <div>
-                                <div style="font-weight: 600; margin-bottom: 0.25rem;">Physics + AI Engine</div>
-                                <div style="font-size: 0.85rem; color: var(--color-gray);">Real-time processing</div>
-                            </div>
+                    </div>
+                    <div class="signal-grid">
+                        <div>
+                            <strong>AI</strong>
+                            <span>Agentic systems</span>
                         </div>
-                        <div style="text-align: center; color: var(--color-accent); font-size: 1.5rem;">↓</div>
-                        <div style="display: flex; align-items: center; gap: 1.5rem; padding: 1.5rem; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px;">
-                            <div style="width: 50px; height: 50px; background: var(--gradient-primary); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem;">📊</div>
-                            <div>
-                                <div style="font-weight: 600; margin-bottom: 0.25rem;">Actionable Insights</div>
-                                <div style="font-size: 0.85rem; color: var(--color-gray);">Predictive recommendations</div>
-                            </div>
+                        <div>
+                            <strong>Risk</strong>
+                            <span>Audit-ready controls</span>
                         </div>
+                        <div>
+                            <strong>Scale</strong>
+                            <span>Payment switching</span>
+                        </div>
+                        <div>
+                            <strong>Ops</strong>
+                            <span>Reliability leadership</span>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section class="metrics-strip" aria-label="Career metrics">
+            <div class="container metrics-grid">
+                <div class="metric-card reveal">
+                    <strong>24</strong>
+                    <span>Years in Payments & Technology</span>
+                    <small>Visa infrastructure and AI consulting</small>
+                </div>
+                <div class="metric-card reveal">
+                    <strong>13+</strong>
+                    <span>Years at Visa Inc.</span>
+                    <small>Director to Senior Director</small>
+                </div>
+                <div class="metric-card reveal">
+                    <strong>~50K</strong>
+                    <span>Platform Transaction Scale</span>
+                    <small>Authorizations per second</small>
+                </div>
+                <div class="metric-card reveal">
+                    <strong>99.9999%</strong>
+                    <span>High-Availability Environment</span>
+                    <small>Core payment platform uptime</small>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-pad" id="expertise">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">What I Do</p>
+                    <h2>Expertise</h2>
+                    <p>Enterprise-grade engineering discipline applied to AI, payments, and compliance.</p>
+                </div>
+                <div class="card-grid six-grid">
+                    <article class="feature-card reveal">
+                        <span class="card-icon">AI</span>
+                        <h3>Enterprise AI & Agentic Systems</h3>
+                        <p>Autonomous AI agents, multi-agent orchestration, and LLM-powered automation for trading, compliance monitoring, and business process optimization.</p>
+                    </article>
+                    <article class="feature-card reveal">
+                        <span class="card-icon">PAY</span>
+                        <h3>Payment Infrastructure</h3>
+                        <p>High-volume transaction processing architecture across ISO 8583, ISO 20022, real-time payment rails, authorization switching, and settlement systems.</p>
+                    </article>
+                    <article class="feature-card reveal">
+                        <span class="card-icon">GRC</span>
+                        <h3>Compliance Automation</h3>
+                        <p>AI-powered KYC/AML, transaction monitoring, and regulatory compliance systems designed with SOX, PCI DSS, and FFIEC awareness.</p>
+                    </article>
+                    <article class="feature-card reveal">
+                        <span class="card-icon">MVP</span>
+                        <h3>AI Product & Startup Advisory</h3>
+                        <p>Product strategy, AI architecture, MVP development, and go-to-market execution for fintech, compliance, and enterprise AI startups.</p>
+                    </article>
+                    <article class="feature-card reveal">
+                        <span class="card-icon">SRE</span>
+                        <h3>Reliability & Operational Readiness</h3>
+                        <p>Risk-based testing, capacity planning, disaster recovery, and observability for systems where failure is not an option.</p>
+                    </article>
+                    <article class="feature-card reveal">
+                        <span class="card-icon">TRD</span>
+                        <h3>Automated Trading Infrastructure</h3>
+                        <p>Multi-agent trading systems with real-time market data, risk management, execution controls, circuit breakers, and full audit trails.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-pad muted-section" id="experience">
+            <div class="container split-layout">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Career</p>
+                    <h2>Experience</h2>
+                    <p>24 years building and leading infrastructure that processes billions of transactions.</p>
+                    <a class="text-link" href="pages/experience.html">Full Experience -></a>
+                </div>
+                <div class="timeline reveal">
+                    <article class="timeline-item">
+                        <span>Now</span>
+                        <h3>CEO (US)</h3>
+                        <p class="company">Bayshore Intelligence Solutions</p>
+                        <p>Boutique AI consulting and software development across agentic AI, intelligent compliance automation, KYC/AML systems, and startup advisory.</p>
+                    </article>
+                    <article class="timeline-item">
+                        <span>Visa</span>
+                        <h3>Senior Director, Switching Systems Test Engineering</h3>
+                        <p class="company">Visa Inc.</p>
+                        <p>Led testing, reliability, and release certification for Visa's core global payment authorization platform while managing 100+ engineers across geographies.</p>
+                    </article>
+                    <article class="timeline-item">
+                        <span>Visa</span>
+                        <h3>Director, Switching Systems Test Engineering</h3>
+                        <p class="company">Visa Inc.</p>
+                        <p>Built risk-based testing programs, supported financial audit readiness, and applied AI-driven automation to reduce production defects in the domain by 50%.</p>
+                    </article>
+                    <article class="timeline-item">
+                        <span>Origin</span>
+                        <h3>Software Developer to Test Manager</h3>
+                        <p class="company">RS Software, supporting Visa Inc.</p>
+                        <p>Developed on Visa's mainframe with S/390 Assembler and TPF, then managed QA for global payments infrastructure.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-pad" id="work">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Selected Work</p>
+                    <h2>Case Studies & Engagements</h2>
+                </div>
+                <div class="case-grid">
+                    <article class="case-card reveal">
+                        <p class="case-kicker">Payments</p>
+                        <h3>Global Payment Platform Reliability Leadership</h3>
+                        <p>Led testing, certification, and release engineering for Visa's core authorization platform, mapping risk-based testing frameworks to SOX, PCI DSS, and FFIEC requirements.</p>
+                        <small>Client confidentiality applies. Details available under NDA.</small>
+                    </article>
+                    <article class="case-card reveal">
+                        <p class="case-kicker">Agentic AI</p>
+                        <h3>Multi-Agent Trading and Intelligence Infrastructure</h3>
+                        <p>Architected a multi-agent AI system combining market data processing, sentiment analysis, automated risk management, and human-in-the-loop overrides.</p>
+                        <small>Operational rigor from payments applied to AI orchestration.</small>
+                    </article>
+                    <article class="case-card reveal">
+                        <p class="case-kicker">Compliance</p>
+                        <h3>KYC/AML Automation and Startup Advisory</h3>
+                        <p>Advising on AI-powered identity verification, regulatory compliance automation, product strategy, and architecture for early-stage fintech and compliance startups.</p>
+                        <small>Client confidentiality applies.</small>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-pad muted-section" id="labs">
+            <div class="container split-layout align-start">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Automated Research & Experiments</p>
+                    <h2>Insights & Labs</h2>
+                    <p>AI-curated daily research and experimental trading systems, clearly separated from professional services.</p>
+                </div>
+                <div class="labs-stack">
+                    <article class="lab-card reveal">
+                        <div class="lab-topline">
+                            <span class="card-icon">LAB</span>
+                            <small>Automated - Updated daily</small>
+                        </div>
+                        <h3>Daily AI Digest</h3>
+                        <p>Curated daily research on LLM pricing, model releases, and AI agent ecosystem developments. Generated automatically at noon Pacific from verified sources.</p>
+                        <a class="text-link" href="pages/labs.html#digest">View Latest Digest -></a>
+                    </article>
+                    <article class="lab-card reveal">
+                        <div class="lab-topline">
+                            <span class="card-icon">MKT</span>
+                            <small>Experimental - Not financial advice</small>
+                        </div>
+                        <h3>MarketPulse (Paused)</h3>
+                        <p>Automated pre-market stock scanning system. Currently paused, with historical reports available for review.</p>
+                        <a class="text-link" href="pages/labs.html#marketpulse">View Reports -></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section section-pad">
+            <div class="container">
+                <div class="cta-card reveal">
+                    <p class="eyebrow">Have a complex AI, payments, or infrastructure challenge?</p>
+                    <h2>I work with enterprise teams and startups to design, build, and deploy reliable AI-powered systems.</h2>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="pages/contact.html">Discuss a Project</a>
+                        <a class="btn btn-secondary" href="https://www.linkedin.com/in/p-kar" target="_blank" rel="noreferrer">Connect on LinkedIn</a>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- CTA Section -->
-    <section style="background: var(--color-darker); border-top: 1px solid var(--color-border);">
-        <div class="section-container">
-            <div style="background: linear-gradient(135deg, rgba(10, 79, 255, 0.1) 0%, rgba(0, 217, 255, 0.05) 100%); border: 1px solid var(--color-border); border-radius: 24px; padding: 5rem 3rem; text-align: center;">
-                <h2 class="fade-in" style="margin-bottom: 1.5rem;">Ready to Transform Your Operations?</h2>
-                <p class="fade-in" style="font-size: 1.2rem; color: var(--color-gray); max-width: 600px; margin: 0 auto 2.5rem;">
-                    Request a demo to see how TwinFab can help prevent yield loss, reduce downtime, and optimize your cleanroom operations.
-                </p>
-                <div class="fade-in">
-                    <a href="pages/contact.html" class="btn-primary" style="font-size: 1.1rem; padding: 1.2rem 3rem;">Request a Demo</a>
-                </div>
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a class="brand footer-brand" href="index.html">
+                    <img src="images/brand-mark.svg" alt="" class="brand-mark">
+                    <span>
+                        <strong>Pradyot Kar</strong>
+                        <small>Enterprise AI + Payment Infrastructure</small>
+                    </span>
+                </a>
+                <p>Built as a close static profile clone of pradykar.com with a structured, maintainable file layout.</p>
+            </div>
+            <div>
+                <h3>Profile</h3>
+                <a href="pages/expertise.html">Expertise</a>
+                <a href="pages/experience.html">Experience</a>
+                <a href="pages/work.html">Selected Work</a>
+                <a href="pages/labs.html">Insights & Labs</a>
+            </div>
+            <div>
+                <h3>Connect</h3>
+                <a href="pages/contact.html">Discuss a Project</a>
+                <a href="https://www.linkedin.com/in/p-kar" target="_blank" rel="noreferrer">LinkedIn</a>
+                <a href="https://bayshoreintel.com" target="_blank" rel="noreferrer">Bayshore Intelligence</a>
             </div>
         </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="footer-container">
-            <div class="footer-grid">
-                <div>
-                    <img src="images/logo.png" alt="TwinFab Logo" class="footer-brand-logo">
-                    <p class="footer-tagline">AI-powered operational digital twins for semiconductor cleanrooms and advanced manufacturing.</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Pages</h4>
-                    <ul class="footer-links">
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="pages/solution.html">Solution</a></li>
-                        <li><a href="pages/technology.html">Technology</a></li>
-                        <li><a href="pages/about.html">About</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Company</h4>
-                    <ul class="footer-links">
-                        <li><a href="pages/about.html">About TwinFab</a></li>
-                        <li><a href="https://www.linkedin.com/company/twinfab-inc/" target="_blank">LinkedIn</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Contact</h4>
-                    <ul class="footer-links">
-                        <li><a href="pages/contact.html">Request Demo</a></li>
-                        <li><a href="mailto:contact@twinfab.ai">contact@twinfab.ai</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <div>© 2026 TwinFab, Inc. All rights reserved.</div>
-                <div><a href="#" style="color: var(--color-gray); text-decoration: none;">Back to top ↑</a></div>
-            </div>
+        <div class="container footer-bottom">
+            <span>&copy; <span data-year></span> Pradyot Kar. All rights reserved.</span>
+            <a href="#main">Back to top</a>
         </div>
     </footer>
 
     <script src="js/main.js"></script>
-    
-    <style>
-        .digital-twin-viz {
-            background: rgba(10, 14, 39, 0.6);
-            border: 1px solid var(--color-border);
-            border-radius: 20px;
-            padding: 3rem;
-            backdrop-filter: blur(10px);
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .digital-twin-viz::before {
-            content: '';
-            position: absolute;
-            top: -50%;
-            left: -50%;
-            width: 200%;
-            height: 200%;
-            background: conic-gradient(from 0deg at 50% 50%, transparent 0deg, rgba(10, 79, 255, 0.1) 90deg, transparent 180deg);
-            animation: rotate 20s linear infinite;
-        }
-
-        @keyframes rotate {
-            from { transform: rotate(0deg); }
-            to { transform: rotate(360deg); }
-        }
-
-        .viz-grid {
-            position: relative;
-            z-index: 1;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1.5rem;
-        }
-
-        .viz-card {
-            background: rgba(255, 255, 255, 0.03);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            border-radius: 12px;
-            padding: 1.5rem;
-            transition: all 0.3s ease;
-        }
-
-        .viz-card:hover {
-            background: rgba(255, 255, 255, 0.05);
-            border-color: var(--color-primary);
-            transform: translateY(-4px);
-        }
-
-        .viz-icon {
-            font-size: 1.8rem;
-            margin-bottom: 1rem;
-        }
-
-        .viz-title {
-            font-weight: 600;
-            font-size: 1rem;
-            margin-bottom: 0.5rem;
-        }
-
-        .viz-desc {
-            font-size: 0.85rem;
-            color: var(--color-gray);
-            line-height: 1.5;
-        }
-
-        .hero-visual {
-            position: relative;
-            animation: fadeInUp 1s ease-out 0.2s both;
-        }
-
-        @media (max-width: 1024px) {
-            .digital-twin-viz {
-                margin-top: 3rem;
-            }
-        }
-    </style>
 </body>
 </html>
