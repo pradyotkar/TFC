@@ -1,157 +1,68 @@
-# TwinFab Website
+# Pradyot Kar Website Clone
 
-AI-powered operational digital twins for semiconductor cleanrooms and advanced manufacturing.
+Static profile website based on the public content and structure of [pradykar.com](https://pradykar.com/). The site presents Pradyot Kar's enterprise AI, payments, compliance automation, reliability, and labs profile in a maintainable file structure.
 
-## 📁 File Structure
+## File Structure
 
-```
-twinfab-website/
-├── index.html              # Home page
-├── css/
-│   └── style.css          # Main stylesheet
-├── js/
-│   └── main.js            # JavaScript functionality
-├── images/
-│   └── logo.png           # TwinFab logo
-├── pages/
-│   ├── solution.html      # Solution page
-│   ├── technology.html    # Technology page
-│   ├── about.html         # About page
-│   └── contact.html       # Contact page
-└── README.md              # This file
-```
-
-## 🚀 Getting Started
-
-### Option 1: Open Locally
-1. Extract the ZIP file
-2. Open `index.html` in your web browser
-3. Navigate through the site using the menu
-
-### Option 2: Deploy to Web Server
-1. Upload all files to your web server
-2. Ensure the folder structure is maintained
-3. Access via your domain (e.g., https://twinfab.ai)
-
-## 🎨 Features
-
-- **Responsive Design**: Works on desktop, tablet, and mobile devices
-- **Modern Aesthetics**: Custom fonts, gradients, and animations
-- **Multi-page Structure**: Separate pages for different content areas
-- **Interactive Elements**: Smooth scrolling, hover effects, and animations
-- **Contact Form**: Ready for integration with backend services
-
-## 📄 Pages
-
-1. **Home** (`index.html`)
-   - Hero section with value proposition
-   - Benefits overview
-   - Platform preview
-   - Call-to-action
-
-2. **Solution** (`pages/solution.html`)
-   - Problem/solution comparison
-   - Key benefits details
-   - Industries served
-
-3. **Technology** (`pages/technology.html`)
-   - Platform architecture
-   - Core capabilities
-   - Technical specifications
-   - Integration options
-
-4. **About** (`pages/about.html`)
-   - Mission and vision
-   - What TwinFab delivers
-   - Trust-building approach
-   - Industries served
-
-5. **Contact** (`pages/contact.html`)
-   - Contact form
-   - Email and social links
-   - Response time information
-
-## 🎨 Customization
-
-### Colors
-Edit CSS variables in `css/style.css`:
-```css
-:root {
-    --color-primary: #0A4FFF;
-    --color-secondary: #00D9FF;
-    --color-accent: #00FFB8;
-    /* ... */
-}
+```text
+pradykar-profile/
++-- index.html                 # Home page with hero, metrics, expertise, experience, work, labs, and CTA
++-- css/
+|   +-- styles.css             # Shared responsive styling, dark theme, cards, timelines, and forms
++-- js/
+|   +-- main.js                # Mobile navigation, active nav state, reveal animations, form prototype
++-- images/
+|   +-- brand-mark.svg         # Self-contained SVG brand mark
++-- pages/
+|   +-- expertise.html         # Expanded expertise profile
+|   +-- experience.html        # Career timeline and leadership details
+|   +-- work.html              # Selected work and engagement themes
+|   +-- labs.html              # Daily AI Digest and MarketPulse lab profiles
+|   +-- contact.html           # Static project intake/contact page
++-- README.md                  # Project documentation
 ```
 
-### Fonts
-The site uses Google Fonts (Clash Display and Satoshi). Change in HTML `<head>`:
-```html
-<link href="https://fonts.googleapis.com/..." rel="stylesheet">
+## What Was Analyzed
+
+The live site content identifies Pradyot Kar as an enterprise AI and payment infrastructure leader, former Visa Senior Director, and CEO (US) of Bayshore Intelligence Solutions. Key sections represented in this clone:
+
+- Enterprise AI and agentic systems
+- Payment infrastructure and high-scale authorization platforms
+- Compliance automation, KYC/AML, SOX, PCI DSS, and FFIEC context
+- Reliability and operational readiness
+- Startup advisory and AI product architecture
+- Daily AI Digest and MarketPulse experiments
+- Contact / project discussion CTA
+
+## Preview Locally
+
+Open `index.html` directly in a browser, or serve the folder with any static server:
+
+```bash
+python3 -m http.server 8080
 ```
 
-### Content
-- Edit HTML files directly to update text
-- Replace images in the `images/` folder
-- Update links in navigation and footer
+Then visit:
 
-## 📧 Contact Form Integration
-
-The contact form currently shows a browser alert. To connect to a backend:
-
-1. **Update `js/main.js`** - Replace the form handler
-2. **Common options**:
-   - FormSpree
-   - Netlify Forms
-   - Custom PHP/Node.js backend
-   - EmailJS
-
-Example with FormSpree:
-```html
-<form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+```text
+http://localhost:8080
 ```
 
-## 🌐 Browser Support
+## Customization Notes
 
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
-- Mobile browsers
+- Update page copy directly in the HTML files.
+- Adjust colors, layout, and responsive behavior in `css/styles.css`.
+- Replace `images/brand-mark.svg` with a production logo if one is available.
+- The contact form is a front-end prototype. Connect it to a CRM, Formspree, Netlify Forms, EmailJS, or a custom backend before production use.
+- External links currently point to LinkedIn and Bayshore Intelligence Solutions.
 
-## 📱 Responsive Breakpoints
-
-- Desktop: 1024px and above
-- Tablet: 768px - 1023px
-- Mobile: Below 768px
-
-## ⚡ Performance Tips
-
-- Images are optimized PNG format
-- CSS animations use GPU acceleration
-- Minimal external dependencies
-- Lazy loading can be added for images
-
-## 🔧 Technical Stack
+## Technical Stack
 
 - HTML5
-- CSS3 (with custom properties)
+- CSS3 custom properties
 - Vanilla JavaScript
-- Google Fonts (Clash Display, Satoshi)
+- Google Fonts: Inter and JetBrains Mono
 
-## 📝 Notes
+## Deployment
 
-- The site uses a dark theme throughout
-- Animations trigger on scroll for fade-in effects
-- Mobile menu collapses into hamburger on small screens
-- All pages share consistent header and footer
-
-## 🤝 Support
-
-For questions or issues:
-- Email: contact@twinfab.ai
-- LinkedIn: https://www.linkedin.com/company/twinfab-inc/
-
-## 📄 License
-
-© 2026 TwinFab, Inc. All rights reserved.
+This site can be deployed to any static host, including GitHub Pages, Netlify, Vercel, Cloudflare Pages, or a basic web server. Preserve the folder structure so relative links and shared assets resolve correctly.
